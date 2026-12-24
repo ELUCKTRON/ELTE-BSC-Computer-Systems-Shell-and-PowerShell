@@ -42,7 +42,7 @@ Why: among $1 \dots p_1 p_2$ the multiples of $p_1$ ($p_2$ of them) and of $p_2$
 
 > **Theorem (Euler).** If $\gcd(a, m) = 1$ then $a^{\varphi(m)} \equiv 1 \pmod m$.
 
-Idea of the proof: take a reduced residue system $r_1, \dots, r_k$ ($k = \varphi(m)$). Multiplying each by $a$ gives again a reduced residue system (just reordered). So the products are congruent: $`r_1 \cdots r_k \equiv a^k \, r_1 \cdots r_k`$, and dividing by the $r_i$ (allowed, they are coprime to $m$) gives $a^k \equiv 1$.
+Idea of the proof: take a reduced residue system $r_1, \dots, r_k$ ($`k = \varphi(m)`$). Multiplying each by $a$ gives again a reduced residue system (just reordered). So the products are congruent: $`r_1 \cdots r_k \equiv a^k \, r_1 \cdots r_k`$, and dividing by the $r_i$ (allowed, they are coprime to $m$) gives $a^k \equiv 1$.
 
 > **Theorem (Fermat).** For a prime $p$ and $\gcd(a, p) = 1$: $a^{p-1} \equiv 1 \pmod p$, hence $a^p \equiv a \pmod p$. (Special case of Euler with $\varphi(p) = p - 1$.)
 
